@@ -24,7 +24,7 @@ I am a software engineer with a degree in Computer Engineering and a Master's in
 
 ## Selected work
 
-- **Carbon credit sales platform.** Built for machine-to-machine integrations from day one, with Keycloak, a ledger for every credit sold and a direct integration with the carbon credit registry. I built its API in C# with Entity Framework. More than 100 customers in its first 6 months.
+- **Carbon credit sales platform.** Built for machine-to-machine integrations from day one, with Keycloak, a ledger for every credit sold and a direct integration with the carbon credit registry. I built its API in C# with Entity Framework. Dozens of customers in its first 6 months.
 - **Area monitoring with satellite images.** Hundreds of Sentinel images per day and daily deforestation alerts that GIS specialists validate. Infrastructure cost cut by half after a cloud migration, and storage cost cut by more than 70% by storing the images as Cloud Optimized GeoTIFFs.
 - **Geospatial data lake pipeline.** A Python pipeline that loads more than 20 public geospatial datasets every day, from spreadsheets and shapefiles. If a field is missing, the internal portal shows a warning, so each team owns its data quality.
 - **Map platform for public data.** Official boundaries and about 4,000 public time series, with vector tiles served straight from PostGIS. A chat on a local model answers with hybrid search, and the server calculates the numbers so the model only copies them. I brought the p95 of the series query from 221 ms to 39 ms.
