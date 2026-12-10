@@ -16,7 +16,7 @@ I am a software engineer with a degree in Computer Engineering and a Master's in
 
 - **B2B SaaS.** I am building a copilot for sales and customer service teams. It is multi-tenant, with subscription billing, channel and ERP integrations and a RAG service on pgvector, and a person always sends the final message.
 - **Construction tech.** Senior full stack developer on a takeoff and cost estimation platform. I rewrote the estimates front end with server-side prefetch and cache, and page load went from about 8 minutes to under 1 minute. I also reviewed code and ran production deploys with Terraform.
-- **Engineering management.** I grew from senior engineer to engineering manager in four years and led a team of four. I owned architecture reviews, the technology budget and platform costs, and kept reviewing code and mentoring.
+- **Engineering management.** I joined as a senior engineer in 2021, became engineering manager in 2024 and led a team of four until 2025. I owned architecture reviews, the technology budget and platform costs, and kept reviewing code and mentoring.
 - **Geospatial and Earth Observation.** I led platforms for the whole lifecycle of forest conservation projects (REDD+), from satellite monitoring with Sentinel-1 and Sentinel-2 to data management and carbon credit sales (MRV systems).
 - **Integrations and access control.** RabbitMQ with TLS for internal systems, with a C# client factory, and Keycloak as identity provider for machine-to-machine integrations.
 - **Regulated finance.** A .NET Core API for a central bank's Open Finance system, and database integrations with SSIS.
