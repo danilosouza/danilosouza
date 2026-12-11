@@ -1,10 +1,10 @@
 # Danilo Souza
 
-**Senior Full-Stack & Applied AI Engineer** · 10+ years · Pamplona, Spain · remote
+**Senior Product Engineer · Geospatial Data** · 10+ years · Pamplona, Spain · remote
 
 Spanish residence and work permit, no sponsorship needed.
 
-The first step of a system is to listen and understand. I take products from the first conversation with users to production, and I love to work on cross-discipline scenarios.
+I like to help people realize what software can do for them. Listen first, then build. I take products from the first conversation with users to production.
 
 I have the idea that we can make the world more understandable through geospatial visualization.
 
@@ -18,16 +18,16 @@ I am a software engineer with a degree in Computer Engineering and a Master's in
 - **Construction tech.** Senior full stack developer on a takeoff and cost estimation platform. I rewrote the estimates front end with server-side prefetch and cache, and page load went from about 8 minutes to under 1 minute. I also reviewed code, ran production deploys with Terraform and set up monitoring with Prometheus and Grafana in containers in the cloud.
 - **Engineering management.** I joined as a senior engineer in 2021, became engineering manager in 2024 and led a team of four until 2025. I owned architecture reviews, the technology budget and platform costs, and kept reviewing code and mentoring.
 - **Geospatial and Earth Observation.** I led platforms for the whole lifecycle of forest conservation projects (REDD+), from satellite monitoring with Sentinel-1 and Sentinel-2 to data management and carbon credit sales (MRV systems).
-- **Integrations and access control.** RabbitMQ with TLS for internal systems, with a C# client factory, and Keycloak as identity provider for machine-to-machine integrations.
+- **Integrations and access control.** RabbitMQ for the communication between internal systems, and Keycloak as identity provider for machine-to-machine integrations.
 - **Regulated finance.** A .NET Core API for a central bank's Open Finance system, and database integrations with SSIS.
 - **Industrial automation.** I started with sensors, signals and robots. On a robotic machine I cleaned noisy laser scans with a noise reduction filter, tested in MATLAB and written in C and C++.
 
 ## Selected work
 
-- **Carbon credit sales platform.** Built for machine-to-machine integrations from day one, with Keycloak, a ledger for every credit sold and a direct integration with the carbon credit registry. I built its API in C# with Entity Framework. Dozens of customers in its first 6 months.
-- **Area monitoring with satellite images.** Hundreds of Sentinel images per day and daily deforestation alerts that GIS specialists validate. Infrastructure cost cut by half after a cloud migration, and storage cost cut by more than 70% by storing the images as Cloud Optimized GeoTIFFs.
-- **Geospatial data lake pipeline.** A Python pipeline that loads more than 20 public geospatial datasets every day, from spreadsheets and shapefiles. If a field is missing, the internal portal shows a warning, so each team owns its data quality.
-- **Map platform for public data.** Official boundaries and about 4,000 public time series, with vector tiles served straight from PostGIS. A chat on a local model answers with hybrid search, and the server calculates the numbers so the model only copies them. I brought the p95 of the series query from 221 ms to 39 ms.
+- **Carbon credits platform.** Built for machine-to-machine integrations from day one, with Keycloak, a ledger for every credit sold and a direct integration with the carbon credit registry. I built its API in C# with Entity Framework. Dozens of customers in its first 6 months.
+- **Area monitoring with satellite images.** Tens of thousands of hectares of forest, across several areas of thousands of hectares each, monitored with Sentinel-1 and Sentinel-2 images. Designed to process hundreds of images per day, with daily deforestation alerts that GIS specialists validate. I co-designed the data model. Infrastructure cost cut by half after a cloud migration, then storage cost cut by more than 70% by storing the images as Cloud Optimized GeoTIFFs.
+- **Geospatial data lake pipeline.** A pipeline that loads dozens of public geospatial datasets every day, from spreadsheets and shapefiles. If a field is missing, the internal portal shows a warning, so each team owns its data quality.
+- **Map platform for public data.** Official boundaries and about 4,000 public time series, with vector tiles served straight from PostGIS. A chat on a local model answers with hybrid search, and the server calculates the numbers so the model only copies them.
 - **LLM engineering pipeline.** Issue analysis, development and testing with LLMs in separate steps, and a dashboard that tracks token usage in each step. A person reviews every change before it goes anywhere.
 
 ## How I work
