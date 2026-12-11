@@ -24,7 +24,7 @@ I am a software engineer with a degree in Computer Engineering and a Master's in
 
 ## Selected work
 
-- **Carbon credits platform.** Built for machine-to-machine integrations from day one, with one identity provider for people and machines, a ledger for every credit sold and a direct integration with the carbon credit registry. I built its API in C# with Entity Framework. Dozens of customers in its first 6 months.
+- **Carbon credits platform.** Built for machine-to-machine integrations from day one, with one identity provider for people and machines, a ledger for every credit sold and a direct integration with the carbon credit registry. I built its API in C# with Entity Framework.
 - **Area monitoring with satellite images.** Tens of thousands of hectares of forest, across several areas of thousands of hectares each, monitored with Sentinel-1 and Sentinel-2 images. Designed to process hundreds of images per day, with daily deforestation alerts that GIS specialists validate. I co-designed the data model. Infrastructure cost cut by half after the team's cloud migration, then storage cost cut by more than 70% by storing the images as Cloud Optimized GeoTIFFs.
 - **Geospatial data lake pipeline.** A pipeline that loads dozens of public geospatial datasets every day, from spreadsheets and shapefiles. If a field is missing, the internal portal shows a warning, so each team owns its data quality.
 - **Map platform for public data.** Official boundaries and about 4,000 public time series, with vector tiles served straight from PostGIS. A chat on a local model answers with hybrid search, and the server calculates the numbers so the model only copies them.
